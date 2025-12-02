@@ -1,0 +1,7 @@
+✅ O — Open/Closed Principle (OCP)
+
+Software entities should be open for extension but closed for modification.
+➡️ You should add new features without modifying existing code.
+
+Example:
+Add new payment methods by creating new classes, not editing the existing payment class.

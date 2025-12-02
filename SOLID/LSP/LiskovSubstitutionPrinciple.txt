@@ -1,0 +1,7 @@
+✅ L — Liskov Substitution Principle (LSP)
+
+Child classes should be usable in place of parent classes without breaking the system.
+➡️ Subclass must behave like the parent class.
+
+Example:
+If Bird has fly(), then Penguin should NOT extend Bird because it cannot fly.

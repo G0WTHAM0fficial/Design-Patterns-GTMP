@@ -1,0 +1,8 @@
+✅ D — Dependency Inversion Principle (DIP)
+
+High-level modules should depend on abstractions, not concrete classes.
+➡️ Make classes depend on interfaces, not actual implementations.
+
+Example:
+NotificationService depends on INotification interface →
+So you can plug in Email/SMS/Push easily.

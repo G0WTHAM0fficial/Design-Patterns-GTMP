@@ -1,0 +1,8 @@
+✅ I — Interface Segregation Principle (ISP)
+
+Clients should not be forced to depend on interfaces they don’t use.
+➡️ Create small, specific interfaces instead of one big interface.
+
+Example:
+Instead of IMachine with print(), scan(), fax(),
+Create separate ones like IPrinter, IScanner, IFax.

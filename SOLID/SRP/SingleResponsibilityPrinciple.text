@@ -1,0 +1,8 @@
+✅ S — Single Responsibility Principle (SRP)
+
+A class should have only one reason to change.
+➡️ Means one class = one job.
+Keeps code clean, maintainable, and reduces bugs.
+
+Example:
+A Report class should only generate reports, not send emails.
